@@ -21,7 +21,7 @@ class VendingMachine {
                         remaining[i] = 3;
                 }
 
-                cout << "Initializing Machine (N=" << to_string(nums) << ")" << endl;
+                cout << "Initializing machine (N=" << to_string(nums) << ")" << endl;
         }
         void read_names(){
                 for (int i = 0; i < nums; i++){
